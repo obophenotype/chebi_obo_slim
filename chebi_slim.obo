@@ -1,5 +1,5 @@
 format-version: 1.2
-data-version: chebi/obophenotype/releases/2026-11-10/chebi_slim.owl
+data-version: chebi/obophenotype/releases/2026-12-06/chebi_slim.owl
 subsetdef: 1:STAR ""
 subsetdef: 2:STAR ""
 subsetdef: 3:STAR ""
@@ -7,8 +7,8 @@ synonymtypedef: BRAND:NAME ""
 synonymtypedef: http://purl.obolibrary.org/obo/chebi/INN ""
 synonymtypedef: IUPAC:NAME ""
 ontology: chebi/obophenotype/chebi_slim
-property_value: http://purl.org/dc/elements/1.1/source http://purl.obolibrary.org/obo/chebi/257/chebi.owl
-property_value: owl:versionInfo "2026-11-10" xsd:string
+property_value: http://purl.org/dc/elements/1.1/source http://purl.obolibrary.org/obo/chebi/258/chebi.owl
+property_value: owl:versionInfo "2026-12-06" xsd:string
 
 [Term]
 id: CHEBI:100147
@@ -16511,6 +16511,7 @@ def: "An organic cation obtained by protonation of the secondary amino function 
 subset: 3:STAR
 synonym: "(2R)-2-[(2S)-6-fluoro-3,4-dihydro-2H-1-benzopyran-2-yl]-N-{(2R)-2-[(2R)-6-fluoro-3,4-dihydro-2H-1-benzopyran-2-yl]-2-hydroxyethyl}-2-hydroxyethan-1-aminium" EXACT IUPAC:NAME [IUPAC]
 synonym: "(2R)-2-[(2S)-6-fluoro-3,4-dihydro-2H-1-benzopyran-2-yl]-N-{(2R)-2-[(2R)-6-fluoro-3,4-dihydro-2H-1-benzopyran-2-yl]-2-hydroxyethyl}-2-hydroxyethan-1-aminium" RELATED IUPAC:NAME [iupac]
+synonym: "(S,R,R,R)-nebivolol" RELATED [uniprot_ft]
 synonym: "(S,R,R,R)-nebivolol cation" RELATED [chebi]
 is_a: CHEBI:25697 ! organic cation
 is_a: CHEBI:35274 ! ammonium ion derivative
@@ -36710,7 +36711,6 @@ namespace: chebi_ontology
 alt_id: CHEBI:20681
 def: "Any member of the class of pteridines in which the the pteridine ring has been reduced by the formal addition of one molecule of hydrogen to positions 6 and 7." []
 subset: 3:STAR
-synonym: "a 6,7-dihydropteridine" RELATED [uniprot_ft]
 is_a: CHEBI:26373 ! pteridines
 property_value: https://w3id.org/chemrof/charge "0" xsd:integer
 property_value: https://w3id.org/chemrof/generalized_empirical_formula "C6N4R6" xsd:string
@@ -41044,7 +41044,6 @@ alt_id: CHEBI:2587
 def: "Any primary amine in which the substituent attached to nitrogen is an alkyl group." []
 subset: 3:STAR
 synonym: "Alkylamine" RELATED [kegg.compound]
-synonym: "alkylamine" RELATED [uniprot_ft]
 xref: kegg.compound:C01664 {source="kegg.compound"}
 is_a: CHEBI:32877 ! primary amine
 relationship: RO:0018033 CHEBI:17664 ! is conjugate base of alkylaminium
@@ -57523,6 +57522,38 @@ property_value: monoisotopic:mass "189.1346" xsd:decimal
 property_value: smiles:string "NC(=[NH2+])NCCCC[C@H]([NH3+])C(=O)[O-]" xsd:string
 
 [Term]
+id: CHEBI:143014
+name: ML240
+namespace: chebi_ontology
+def: "A member of the class of quinazolines that is quinazoline which is substituted at positions 2, 5 and 8 by 2-amino-1<em>H</em>-benzimidazol-1-yl, benzylnitrilo and methoxy groups, respectively. It is a ATP-competetive inhibitor of AAA ATPase p97, also known as valosin-containing protein (VCP)." []
+subset: 3:STAR
+synonym: "2-(2-amino-1H-benzimidazol-1-yl)-8-methoxy-N-(phenylmethyl)-4-quinazolinamine" RELATED [chebi]
+synonym: "2-(2-amino-1H-benzimidazol-1-yl)-N-benzyl-8-methoxyquinazolin-4-amine" EXACT IUPAC:NAME [IUPAC]
+synonym: "2-(2-amino-1H-benzimidazol-1-yl)-N-benzyl-8-methoxyquinazolin-4-amine" RELATED IUPAC:NAME [iupac]
+synonym: "2-(2-amino-1H-benzo[d]imidazol-1-yl)-N-benzyl-8-methoxyquinazolin-4-amine" RELATED [chebi]
+synonym: "ML 240" RELATED [chebi]
+synonym: "ML-240" RELATED [chebi]
+synonym: "ML240" RELATED [chebi]
+xref: cas:1346527-98-7 {source="cas"}
+xref: pubmed:23316025 {source="pubmed"}
+xref: pubmed:24878061 {source="pubmed"}
+xref: pubmed:25377500 {source="pubmed"}
+is_a: CHEBI:22715 ! benzimidazoles
+is_a: CHEBI:33860 ! aromatic amine
+is_a: CHEBI:35618 ! aromatic ether
+is_a: CHEBI:38530 ! quinazolines
+is_a: CHEBI:50994 ! primary amino compound
+is_a: CHEBI:50995 ! secondary amino compound
+relationship: RO:0000087 CHEBI:35610 ! has role antineoplastic agent
+property_value: https://w3id.org/chemrof/charge "0" xsd:integer
+property_value: https://w3id.org/chemrof/generalized_empirical_formula "C23H20N6O" xsd:string
+property_value: https://w3id.org/chemrof/inchi_key_string "NHAMBLRUUJAFOY-UHFFFAOYSA-N" xsd:string
+property_value: https://w3id.org/chemrof/mass "396.454" xsd:decimal
+property_value: inchi:string "InChI=1S/C23H20N6O/c1-30-19-13-7-10-16-20(19)27-23(28-21(16)25-14-15-8-3-2-4-9-15)29-18-12-6-5-11-17(18)26-22(29)24/h2-13H,14H2,1H3,(H2,24,26)(H,25,27,28)" xsd:string
+property_value: monoisotopic:mass "396.16986" xsd:decimal
+property_value: smiles:string "COc1cccc2c(NCc3ccccc3)nc(-n3c(N)nc4ccccc43)nc12" xsd:string
+
+[Term]
 id: CHEBI:143024
 name: 1-carboxybiuret
 namespace: chebi_ontology
@@ -57620,9 +57651,9 @@ name: D-norleucine zwitterion
 namespace: chebi_ontology
 def: "A <small>D</small>-α-amino acid zwitterion arising from the transfer of a proton from the carboxy to the amino group of <small>D</small>-norleucine; major species at pH 7.3." []
 subset: 3:STAR
+synonym: "(2<i>R</i>)-2-aminohexanoate" RELATED [uniprot_ft]
 synonym: "(2R)-2-azaniumylhexanoate" EXACT IUPAC:NAME [IUPAC]
 synonym: "(2R)-2-azaniumylhexanoate" RELATED IUPAC:NAME [iupac]
-synonym: "D-2-aminohexanoate" RELATED [uniprot_ft]
 synonym: "D-2-aminohexanoic acid zwitterion" RELATED [chebi]
 synonym: "D-norleucine zwitterion" RELATED [submitter]
 xref: pubmed:24419381 {source="pubmed"}
@@ -60207,7 +60238,6 @@ synonym: "4-Propenylveratrole" RELATED [chemidplus]
 synonym: "Isoeugenol methyl ether" RELATED [nist]
 synonym: "Isoeugenyl methyl ether" RELATED [nist]
 synonym: "Isohomogenol" RELATED [nist]
-synonym: "isomethyleugenol" RELATED [uniprot_ft]
 synonym: "Methylisoeugenol" RELATED [nist]
 xref: beilstein:880472 {source="beilstein"}
 xref: cas:93-16-3 {source="cas"}
@@ -67725,7 +67755,6 @@ name: pyrazole
 namespace: chebi_ontology
 def: "A monocyclic heteroarene that is a five-membered organic heterocycle containing two nitrogen atoms at positions 1 and 2." []
 subset: 3:STAR
-synonym: "a pyrazole" RELATED [uniprot_ft]
 synonym: "Pyrazol" RELATED [chebi]
 synonym: "pyrazole" EXACT IUPAC:NAME [IUPAC]
 synonym: "pyrazole" RELATED IUPAC:NAME [iupac]
@@ -72075,7 +72104,6 @@ synonym: "AdoMet" RELATED [jcbn]
 synonym: "S-(5'-deoxyadenosin-5'-yl)-L-methionine" RELATED [jcbn]
 synonym: "S-Adenosyl-L-methionine" RELATED [kegg.compound]
 synonym: "S-adenosyl-L-methionine" RELATED [chebi]
-synonym: "S-adenosyl-L-methionine(1+)" RELATED [uniprot_ft]
 synonym: "S-Adenosylmethionine" RELATED [kegg.compound]
 synonym: "S-adenosylmethionine" RELATED [chebi]
 synonym: "SAM" RELATED [jcbn]
@@ -84948,7 +84976,6 @@ synonym: "3,4-Cyanidiol" RELATED [kegg.compound]
 synonym: "Leucoanthocyanidol" RELATED [kegg.compound]
 synonym: "Leucocianidol" RELATED [kegg.compound]
 synonym: "Leucocyanidin" RELATED [kegg.compound]
-synonym: "leucocyanidin" RELATED [uniprot_ft]
 synonym: "Leucocyanidol" RELATED [kegg.compound]
 synonym: "Leukocyanidine" RELATED [kegg.compound]
 synonym: "Procyanidol" RELATED [kegg.compound]
@@ -86436,7 +86463,6 @@ alt_id: CHEBI:564
 subset: 3:STAR
 synonym: "1-(1-Alkenyl)-sn-glycero-3-phosphoethanolamine" RELATED [kegg.compound]
 synonym: "1-Alkenylglycerophosphoethanolamine" RELATED [kegg.compound]
-synonym: "1-alkenylglycerophosphoethanolamine" RELATED [uniprot_ft]
 xref: kegg.compound:C04635 {source="kegg.compound"}
 is_a: CHEBI:36314 ! glycerophosphoethanolamine
 is_a: CHEBI:76170 ! olefinic phospholipid
@@ -94994,7 +95020,6 @@ def: "A polyprenyl phospho oligosaccharide where <em>N</em>-acetyl-β-<small>D</
 subset: 3:STAR
 synonym: "2-(acetylamino)-4-O-[2-(acetylamino)-2-deoxy-beta-D-mannopyranosyl]-2-deoxy-1-O-{hydroxy[(hydroxy{[(2Z,6Z,10Z,14Z,18Z,22Z,26Z,30Z,34E,38E)-3,7,11,15,19,23,27,31,35,39,43-undecamethyltetratetraconta-2,6,10,14,18,22,26,30,34,38,42-undecaen-1-yl]oxy}phosphoryl)oxy]phosphoryl}-D-glucopyranose" EXACT IUPAC:NAME [IUPAC]
 synonym: "2-(acetylamino)-4-O-[2-(acetylamino)-2-deoxy-beta-D-mannopyranosyl]-2-deoxy-1-O-{hydroxy[(hydroxy{[(2Z,6Z,10Z,14Z,18Z,22Z,26Z,30Z,34E,38E)-3,7,11,15,19,23,27,31,35,39,43-undecamethyltetratetraconta-2,6,10,14,18,22,26,30,34,38,42-undecaen-1-yl]oxy}phosphoryl)oxy]phosphoryl}-D-glucopyranose" RELATED IUPAC:NAME [iupac]
-synonym: "N-acetyl-beta-D-mannosaminyl-1,4-N-acetyl-D-glucosaminyldiphosphoundecaprenol" RELATED [uniprot_ft]
 xref: kegg.glycan:G00177 {source="kegg.glycan"}
 is_a: CHEBI:26186 ! polyprenyl phospho oligosaccharide
 relationship: RO:0018034 CHEBI:60057 ! is conjugate acid of N-acetyl-beta-D-mannosaminyl-(1->4)-N-acetyl-D-glucosaminyl undecaprenyl diphosphate(2-)
@@ -97441,7 +97466,6 @@ synonym: "Gulonic acid" RELATED [kegg.compound]
 synonym: "L-Gulonic acid" EXACT [KEGG_COMPOUND]
 synonym: "L-Gulonic acid" RELATED [kegg.compound]
 synonym: "L-gulonic acid" EXACT IUPAC:NAME [IUPAC]
-synonym: "L-gulonic acid" RELATED [uniprot_ft]
 synonym: "L-gulonic acid" RELATED IUPAC:NAME [iupac]
 xref: cas:526-97-6 {source="cas"}
 xref: hmdb:HMDB0003290 {source="hmdb"}
@@ -99564,7 +99588,6 @@ alt_id: CHEBI:23409
 alt_id: CHEBI:3939
 def: "Any one of a class of tetracyclic triterpenoids, formally derived from the triterpene hydrocarbon cucurbitane, developed by some plants (especially those of the family Cucurbitaceaeas) as a defence mechanism against herbivores." []
 subset: 3:STAR
-synonym: "cucurbitacin" RELATED [uniprot_ft]
 synonym: "cucurbitacins" RELATED [chebi]
 xref: wikipedia.en:Cucurbitacin {source="wikipedia.en"}
 is_a: CHEBI:26893 ! tetracyclic triterpenoid
@@ -107743,7 +107766,6 @@ alt_id: CHEBI:25612
 alt_id: CHEBI:36975
 alt_id: CHEBI:7649
 subset: 3:STAR
-synonym: "nucleoside 3'-phosphate" RELATED [uniprot_ft]
 synonym: "nucleoside 3'-phosphates" RELATED [chebi]
 is_a: CHEBI:29075 ! mononucleotide
 relationship: RO:0018034 CHEBI:66949 ! is conjugate acid of nucleoside 3'-phosphate(2-)
@@ -107947,7 +107969,6 @@ subset: 3:STAR
 synonym: "5-alkanamido-3,5-dideoxy-D-glycero-D-galacto-non-2-ulopyranosonic acid" EXACT IUPAC:NAME [IUPAC]
 synonym: "5-alkanamido-3,5-dideoxy-D-glycero-D-galacto-non-2-ulopyranosonic acid" RELATED IUPAC:NAME [iupac]
 synonym: "N-Acylneuraminate" RELATED [kegg.compound]
-synonym: "N-acylneuraminic acid" RELATED [uniprot_ft]
 synonym: "N-acylneuraminic acids" RELATED [chebi]
 xref: kegg.compound:C00591 {source="kegg.compound"}
 is_a: CHEBI:26667 ! sialic acid
@@ -111124,7 +111145,6 @@ synonym: "1,4,5-Insp3" RELATED [chemidplus]
 synonym: "1D-myo-inositol 1,4,5-tris(dihydrogen phosphate)" EXACT IUPAC:NAME [IUPAC]
 synonym: "1D-myo-inositol 1,4,5-tris(dihydrogen phosphate)" RELATED IUPAC:NAME [iupac]
 synonym: "1D-myo-Inositol 1,4,5-trisphosphate" RELATED [kegg.compound]
-synonym: "1D-myo-inositol 1,4,5-trisphosphate" RELATED [uniprot_ft]
 synonym: "D-myo-Inositol 1,4,5-trisphosphate" RELATED [kegg.compound]
 synonym: "D-MYO-INOSITOL-1,4,5-TRIPHOSPHATE" RELATED [pdb-ccd]
 synonym: "Inositol 1,4,5-trisphosphate" RELATED [kegg.compound]
@@ -111419,7 +111439,6 @@ synonym: "2,4-Dihydroxy-7-methoxy-2H-1,4-benzoxazin-3(4H)-one 2-D-glucoside" REL
 synonym: "4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl beta-D-glucopyranoside" EXACT IUPAC:NAME [IUPAC]
 synonym: "4-hydroxy-7-methoxy-3-oxo-3,4-dihydro-2H-1,4-benzoxazin-2-yl beta-D-glucopyranoside" RELATED IUPAC:NAME [iupac]
 synonym: "DIMBOA glucoside" RELATED [kegg.compound]
-synonym: "DIMBOA glucoside" RELATED [uniprot_ft]
 xref: cas:18607-79-9 {source="cas"}
 xref: hmdb:HMDB0029710 {source="hmdb"}
 xref: kegg.compound:C04831 {source="kegg.compound"}
@@ -116822,7 +116841,6 @@ def: "A phosphoethanolamine consisting of ethanolamine having a cytidine 5'-diph
 subset: 3:STAR
 synonym: "5'-O-[{[(2-aminoethoxy)(hydroxy)phosphoryl]oxy}(hydroxy)phosphoryl]cytidine" EXACT IUPAC:NAME [IUPAC]
 synonym: "5'-O-[{[(2-aminoethoxy)(hydroxy)phosphoryl]oxy}(hydroxy)phosphoryl]cytidine" RELATED IUPAC:NAME [iupac]
-synonym: "CDP ethanolamine" RELATED [uniprot_ft]
 synonym: "CDP ethanolamine" RELATED [chemidplus]
 synonym: "cytidine 5'-(trihydrogen diphosphate), P'-(2-aminoethyl) ester" RELATED [chemidplus]
 synonym: "cytidine 5'-[3-(2-aminoethyl) dihydrogen diphosphate]" EXACT IUPAC:NAME [IUPAC]
@@ -125990,7 +126008,6 @@ namespace: chebi_ontology
 alt_id: CHEBI:1062
 alt_id: CHEBI:19535
 subset: 3:STAR
-synonym: "2-dehydro-3-deoxy-L-fuconic acid" RELATED [uniprot_ft]
 synonym: "3,6-dideoxy-L-threo-hex-2-ulosonic acid" EXACT IUPAC:NAME [IUPAC]
 synonym: "3,6-dideoxy-L-threo-hex-2-ulosonic acid" RELATED IUPAC:NAME [iupac]
 xref: kegg.compound:C03827 {source="kegg.compound"}
@@ -130585,7 +130602,6 @@ def: "A compound in which one or more of the OH groups of phosphoric acid have b
 subset: 3:STAR
 synonym: "phosphamide" RELATED [chebi]
 synonym: "phosphamides" RELATED [chebi]
-synonym: "phosphoramide" RELATED [uniprot_ft]
 synonym: "phosphoramides" RELATED [chebi]
 is_a: CHEBI:33256 ! primary amide
 relationship: RO:0018038 CHEBI:26078 ! has functional parent phosphoric acid
@@ -146493,7 +146509,6 @@ relationship: RO:0000087 CHEBI:75772 ! has role Saccharomyces cerevisiae metabol
 relationship: RO:0000087 CHEBI:76971 ! has role Escherichia coli metabolite
 relationship: RO:0000087 CHEBI:77746 ! has role human metabolite
 relationship: RO:0000087 CHEBI:83056 ! has role Daphnia magna metabolite
-relationship: RO:0018036 CHEBI:43254 ! is tautomer of (4S)-4-hydroxy-3,4-dihydropyrimidin-2(1H)-one
 property_value: https://w3id.org/chemrof/charge "0" xsd:integer
 property_value: https://w3id.org/chemrof/generalized_empirical_formula "C4H4N2O2" xsd:string
 property_value: https://w3id.org/chemrof/inchi_key_string "ISAKRJDGNUQOIC-UHFFFAOYSA-N" xsd:string
@@ -147269,6 +147284,7 @@ synonym: "2'-deoxy-2',2'-difluorocytidine" RELATED IUPAC:NAME [iupac]
 synonym: "4-amino-1-((2R,4R,5R)-3,3-difluoro-4-hydroxy-5-(hydroxymethyl)-tetrahydrofuran-2-yl)pyrimidin-2(1H)-one" RELATED [chembl]
 synonym: "gemcitabina" RELATED http://purl.obolibrary.org/obo/chebi/INN [drugbank]
 synonym: "gemcitabine" RELATED http://purl.obolibrary.org/obo/chebi/INN [kegg.drug]
+synonym: "gemcitabine" RELATED [uniprot_ft]
 synonym: "gemcitabinum" RELATED http://purl.obolibrary.org/obo/chebi/INN [drugbank]
 synonym: "Gemzar" RELATED BRAND:NAME [chembl]
 synonym: "LY-188011" RELATED [chembl]
@@ -156648,7 +156664,6 @@ synonym: "(2R)-2-hydroxy-3-(phosphonooxy)propanoic acid" RELATED IUPAC:NAME [iup
 synonym: "3-Phospho-(R)-glycerate" RELATED [kegg.compound]
 synonym: "3-Phospho-D-glycerate" RELATED [kegg.compound]
 synonym: "3-phospho-D-glycerate" RELATED [chebi]
-synonym: "3-phospho-D-glyceric acid" RELATED [uniprot_ft]
 synonym: "3-Phosphoglycerate" RELATED [kegg.compound]
 synonym: "D-Glycerate 3-phosphate" RELATED [kegg.compound]
 synonym: "D-glycerate 3-phosphate" RELATED [chebi]
@@ -161811,7 +161826,6 @@ alt_id: CHEBI:3269
 def: "A CDP-glycerol having unspecified acyl groups (most commonly fatty acyl groups) at the 1- and 2-positions." []
 subset: 3:STAR
 synonym: "1,2-Diacyl-sn-glycero-3-cytidine-5'-diphosphate" RELATED [kegg.compound]
-synonym: "CDP diacylglycerol" RELATED [uniprot_ft]
 synonym: "CDP-1,2-diacylglycerol" RELATED [kegg.compound]
 synonym: "CDP-DAG" RELATED [chebi]
 synonym: "CDP-diacylglycerols" RELATED [chebi]
@@ -169114,7 +169128,6 @@ alt_id: CHEBI:60751
 alt_id: CHEBI:8132
 def: "Any phosphatidylinositol that is phosphorylated at one or more of the hydroxy groups of inositol." []
 subset: 3:STAR
-synonym: "phosphatidylinositol" RELATED [uniprot_ft]
 xref: pubmed:10782093 {source="pubmed"}
 xref: pubmed:15269334 {source="pubmed"}
 xref: pubmed:17035995 {source="pubmed"}
@@ -170274,7 +170287,6 @@ synonym: "ammoniaque" RELATED [chebi]
 synonym: "Ammonium hydroxide" EXACT [KEGG_COMPOUND]
 synonym: "Ammonium hydroxide" RELATED [kegg.compound]
 synonym: "ammonium hydroxide" EXACT IUPAC:NAME [IUPAC]
-synonym: "ammonium hydroxide" RELATED [uniprot_ft]
 synonym: "ammonium hydroxide" RELATED IUPAC:NAME [iupac]
 synonym: "Ammoniumhydroxid" RELATED [chebi]
 synonym: "E527" RELATED [chebi]
@@ -172176,7 +172188,6 @@ namespace: chebi_ontology
 alt_id: CHEBI:1070
 alt_id: CHEBI:19378
 subset: 3:STAR
-synonym: "2,5-didehydro-D-gluconic acid" RELATED [uniprot_ft]
 synonym: "2,5-diketo-D-gluconic acid" RELATED [chebi]
 synonym: "2,5-Diketogluconic acid" RELATED [kegg.compound]
 synonym: "2,5-Dioxo-D-gluconic acid" RELATED [chemidplus]
@@ -178182,7 +178193,6 @@ alt_id: CHEBI:2284
 def: "An oxysterol that is cholesterol which is substituted by hydroxy groups at the 7α and 26 positions." []
 subset: 3:STAR
 synonym: "5-cholestene-3beta,7alpha,26-triol" RELATED [lipidmaps]
-synonym: "7-alpha,26-dihydroxycholesterol" RELATED [uniprot_ft]
 synonym: "7-alpha,27-Dihydroxycholesterol" RELATED [kegg.compound]
 synonym: "Cholest-5-ene-3beta,7alpha,26-triol" RELATED [kegg.compound]
 synonym: "cholest-5-ene-3beta,7alpha,26-triol" EXACT IUPAC:NAME [IUPAC]
@@ -186789,7 +186799,6 @@ name: 2-hydroxy-6-oxonona-2,4-dienedioate
 namespace: chebi_ontology
 subset: 3:STAR
 synonym: "2-hydroxy-6-keto-nona-2,4-dienedioate" RELATED [umbbd.compound]
-synonym: "2-hydroxy-6-oxonona-2,4-diene-1,9-dioate" RELATED [uniprot_ft]
 synonym: "2-hydroxy-6-oxonona-2,4-dienedioate" EXACT IUPAC:NAME [IUPAC]
 synonym: "2-hydroxy-6-oxonona-2,4-dienedioate" RELATED IUPAC:NAME [iupac]
 xref: umbbd.compound:c0425 {source="umbbd.compound"}
@@ -187242,13 +187251,13 @@ name: a 3-acyl-sn-glycero-1-phospho-(1'-sn-glycerol)(1-)
 namespace: chebi_ontology
 subset: 2:STAR
 synonym: "a (S,S)-3-acylglycero-1-phospho-1'-glycerol(1-)" RELATED [submitter]
-synonym: "a 3-acyl-sn-glycero-1-phospho-(1'-sn-glycerol)" RELATED [uniprot_ft]
+synonym: "an <em>sn</em>-glycero-1-phospho-(3'-acyl-1'-<em>sn</em>-glycerol)" RELATED [uniprot_ft]
 xref: pubmed:37708259 {source="pubmed"}
 is_a: CHEBI:78211 ! 1-acylglycero-3-phospho-1'-glycerol(1-)
 property_value: https://w3id.org/chemrof/charge "-1" xsd:integer
 property_value: https://w3id.org/chemrof/generalized_empirical_formula "C7H13O9PR" xsd:string
-property_value: https://w3id.org/chemrof/mass "272.147" xsd:decimal
-property_value: monoisotopic:mass "272.02972" xsd:decimal
+property_value: https://w3id.org/chemrof/mass "272.146" xsd:decimal
+property_value: monoisotopic:mass "272.03027" xsd:decimal
 property_value: smiles:string "*C(=O)OC[C@H](O)COP(=O)([O-])OC[C@@H](O)CO" xsd:string
 
 [Term]
@@ -189474,6 +189483,7 @@ synonym: "furan-2-ylmethanol" EXACT IUPAC:NAME [IUPAC]
 synonym: "furan-2-ylmethanol" RELATED IUPAC:NAME [iupac]
 synonym: "Furfural alcohol" RELATED [chemidplus]
 synonym: "Furfuranol" RELATED [chemidplus]
+synonym: "furfuryl alcohol" RELATED [uniprot_ft]
 synonym: "Furylcarbinol" RELATED [chemidplus]
 xref: cas:98-00-0 {source="cas"}
 xref: hmdb:HMDB0013742 {source="hmdb"}
@@ -190043,7 +190053,6 @@ synonym: "(2R,3R,4R)-2,3,4,5-tetrahydroxypentanoic acid" RELATED IUPAC:NAME [iup
 synonym: "D-Ribonic acid" RELATED [kegg.compound]
 synonym: "D-ribonic acid" EXACT IUPAC:NAME [IUPAC]
 synonym: "D-ribonic acid" RELATED IUPAC:NAME [iupac]
-synonym: "D-ribonic acid" RELATED [uniprot_ft]
 xref: hmdb:HMDB0000867 {source="hmdb"}
 xref: kegg.compound:C01685 {source="kegg.compound"}
 xref: pubmed:22770225 {source="pubmed"}
@@ -202066,6 +202075,25 @@ property_value: monoisotopic:mass "579.15074" xsd:decimal
 property_value: smiles:string "Cl.[H][C@]1(O[C@@]2([H])C[C@](O)(C(=O)CO)Cc3c(O)c4c(c(O)c32)C(=O)c2c(OC)cccc2C4=O)C[C@]([H])(N)[C@@]([H])(O)[C@]([H])(C)O1" xsd:string
 
 [Term]
+id: CHEBI:232545
+name: LCS3
+namespace: chebi_ontology
+def: "LCS3 is a reversible and uncompetitive glutathione disulfide reductase (GSR) and thioredoxin reductase 1 (TXNRD1) inhibitor (IC50=3.3 uM and 3.8 uM, respectively). LCS3 shows anti-tumor activity, and induces apoptosis. LCS3 can be used in lung adenocarcinoma (LUAD) research." []
+subset: 2:STAR
+synonym: "N-(4-chlorophenyl)-5-nitro-2-furancarboxamide" RELATED [submitter]
+synonym: "N-(4-chlorophenyl)-5-nitrofuran-2-carboxamide" RELATED [submitter]
+synonym: "NSC761634" RELATED [submitter]
+xref: cas:109844-92-0 {source="cas"}
+is_a: CHEBI:50860 ! organic molecular entity
+property_value: https://w3id.org/chemrof/charge "0" xsd:integer
+property_value: https://w3id.org/chemrof/generalized_empirical_formula "C11H7ClN2O4" xsd:string
+property_value: https://w3id.org/chemrof/inchi_key_string "JDBZJNUHQINERI-UHFFFAOYSA-N" xsd:string
+property_value: https://w3id.org/chemrof/mass "266.64" xsd:decimal
+property_value: inchi:string "InChI=1S/C11H7ClN2O4/c12-7-1-3-8(4-2-7)13-11(15)9-5-6-10(18-9)14(16)17/h1-6H,(H,13,15)" xsd:string
+property_value: monoisotopic:mass "266.00943" xsd:decimal
+property_value: smiles:string "O=[N+]([O-])c1ccc(/C(O)=N/c2ccc(Cl)cc2)o1" xsd:string
+
+[Term]
 id: CHEBI:232546
 name: sunitinib malate
 namespace: chebi_ontology
@@ -202197,7 +202225,7 @@ name: (R,S)-2,2'-lysobisphophatidate(1-)
 namespace: chebi_ontology
 subset: 2:STAR
 synonym: "(R,S)-2,2'-lysobisphophatidylglycerol(1-)" RELATED [submitter]
-synonym: "1-acyl-sn-glycero-3-phospho-(3'-acyl-sn-1'-glycerol)" RELATED [uniprot_ft]
+synonym: "1-acyl-<em>sn</em>-glycero-3-phospho-(3'-acyl-1'-<em>sn</em>-glycerol)" RELATED [uniprot_ft]
 xref: pubmed:37708259 {source="pubmed"}
 is_a: CHEBI:24360 ! glycerophosphoglycerols
 relationship: RO:0018038 CHEBI:64840 ! has functional parent 1-acyl-sn-glycero-3-phospho-(1'-sn-glycerol)(1-)
@@ -203910,10 +203938,10 @@ is_a: CHEBI:50699 ! oligosaccharide
 
 [Term]
 id: CHEBI:234480
-name: L-(4-hydroxymethyl)glycine zwitterion
+name: L-(4-hydroxyphenyl)glycine zwitterion
 namespace: chebi_ontology
 subset: 2:STAR
-synonym: "L-(4-hydroxymethyl)glycine" RELATED [uniprot_ft]
+synonym: "<small>L</small>-(4-hydroxyphenyl)glycine" RELATED [uniprot_ft]
 xref: pubmed:24375143 {source="pubmed"}
 is_a: CHEBI:59869 ! L-alpha-amino acid zwitterion
 relationship: RO:0018036 CHEBI:31755 ! is tautomer of L-4-hydroxyphenylglycine
@@ -219699,7 +219727,6 @@ namespace: chebi_ontology
 alt_id: CHEBI:13678
 def: "A class of imidazopyrimidines that consists of purine and its substituted derivatives." []
 subset: 3:STAR
-synonym: "a purine" RELATED [uniprot_ft]
 is_a: CHEBI:35875 ! imidazopyrimidine
 property_value: https://w3id.org/chemrof/charge "0" xsd:integer
 property_value: https://w3id.org/chemrof/generalized_empirical_formula "C5N4R7" xsd:string
@@ -220280,6 +220307,7 @@ synonym: "3-(4-aminophenyl)-3-ethylpiperidine-2,6-dione" EXACT IUPAC:NAME [IUPAC
 synonym: "3-(4-aminophenyl)-3-ethylpiperidine-2,6-dione" RELATED IUPAC:NAME [iupac]
 synonym: "3-Ethyl-3-(p-aminophenyl)-2,6-dioxopiperidine" RELATED [chemidplus]
 synonym: "alpha-(p-Aminophenyl)-alpha-ethylglutarimide" RELATED [nist]
+synonym: "aminoglutethimide" RELATED [uniprot_ft]
 synonym: "aminoglutethimide" RELATED http://purl.obolibrary.org/obo/chebi/INN [kegg.drug]
 synonym: "aminoglutethimidum" RELATED http://purl.obolibrary.org/obo/chebi/INN [chemidplus]
 synonym: "aminoglutetimida" RELATED http://purl.obolibrary.org/obo/chebi/INN [chemidplus]
@@ -231834,7 +231862,6 @@ synonym: "2beta,7alpha-dihydroxy-1beta-methyl-8-methylidene-13-oxo-4a,1alpha-epo
 synonym: "GA1" RELATED [chebi]
 synonym: "Gibberellin 1" RELATED [kegg.compound]
 synonym: "Gibberellin A1" RELATED [kegg.compound]
-synonym: "gibberellin-1" RELATED [uniprot_ft]
 xref: cas:545-97-1 {source="cas"}
 xref: kegg.compound:C00859 {source="kegg.compound"}
 xref: knapsack:C00000001 {source="knapsack"}
@@ -232383,7 +232410,6 @@ synonym: "7alpha-hydroxy-1beta-methyl-8-methylidene-13-oxo-4a,1alpha-epoxymethan
 synonym: "GA20" RELATED [chebi]
 synonym: "Gibberellin 20" RELATED [kegg.compound]
 synonym: "Gibberellin A20" RELATED [kegg.compound]
-synonym: "gibberellin-20" RELATED [uniprot_ft]
 xref: cas:19143-87-4 {source="cas"}
 xref: kegg.compound:C02035 {source="kegg.compound"}
 xref: knapsack:C00000020 {source="knapsack"}
@@ -235231,7 +235257,6 @@ synonym: "3,4',5-Trihydroxystilbene" RELATED [kegg.compound]
 synonym: "5-[2-(4-hydroxyphenyl)ethenyl]benzene-1,3-diol" EXACT IUPAC:NAME [IUPAC]
 synonym: "5-[2-(4-hydroxyphenyl)ethenyl]benzene-1,3-diol" RELATED IUPAC:NAME [iupac]
 synonym: "Resveratrol" RELATED [kegg.compound]
-synonym: "resveratrol" RELATED [uniprot_ft]
 xref: beilstein:1912433 {source="beilstein"}
 xref: cas:501-36-0 {source="cas"}
 xref: drugbank:DB02709 {source="drugbank"}
@@ -249709,6 +249734,7 @@ synonym: "citarabina" RELATED http://purl.obolibrary.org/obo/chebi/INN [chemidpl
 synonym: "Cytarabine" RELATED [kegg.compound]
 synonym: "cytarabine" RELATED http://purl.obolibrary.org/obo/chebi/INN [who_mednet]
 synonym: "cytarabine" RELATED http://purl.obolibrary.org/obo/chebi/INN [chemidplus]
+synonym: "cytarabine" RELATED [uniprot_ft]
 synonym: "Cytarabine component of vyxeos" RELATED BRAND:NAME [chembl]
 synonym: "cytarabinum" RELATED http://purl.obolibrary.org/obo/chebi/INN [chemidplus]
 synonym: "Cytosar" RELATED BRAND:NAME [chembl]
@@ -273405,9 +273431,9 @@ synonym: "(6aS,7aS,8aR,8bR)-4-methoxy-2,3,6a,7a,8a,8b-hexahydrocyclopenta[c]oxir
 synonym: "2,3-Epoxyaflatoxin B1" RELATED [kegg.compound]
 synonym: "Aflatoxin B1 2,3-epoxide" RELATED [chemidplus]
 synonym: "Aflatoxin B1 8,9-epoxide" RELATED [chemidplus]
-synonym: "aflatoxin B1 exo-8,9-epoxide" RELATED [uniprot_ft]
 synonym: "Aflatoxin B1 exo-8,9-oxide" RELATED [chemidplus]
 synonym: "Aflatoxin B1-2,3-oxide" RELATED [chemidplus]
+synonym: "aflatoxin B<small><sub>1</sub></small> exo-8,9-epoxide" RELATED [uniprot_ft]
 xref: cas:42583-46-0 {source="cas"}
 xref: kegg.compound:C19586 {source="kegg.compound"}
 is_a: CHEBI:22271 ! aflatoxin
@@ -289182,7 +289208,7 @@ xref: pubmed:38621327 {source="pubmed"}
 xref: pubmed:7265127 {source="pubmed"}
 xref: reaxys:3589845 {source="reaxys"}
 is_a: CHEBI:50418 ! 4-hydroxyphenylglycine
-relationship: RO:0018036 CHEBI:234480 ! is tautomer of L-(4-hydroxymethyl)glycine zwitterion
+relationship: RO:0018036 CHEBI:234480 ! is tautomer of L-(4-hydroxyphenyl)glycine zwitterion
 relationship: RO:0018039 CHEBI:15695 ! is enantiomer of D-4-hydroxyphenylglycine
 property_value: https://w3id.org/chemrof/charge "0" xsd:integer
 property_value: https://w3id.org/chemrof/generalized_empirical_formula "C8H9NO3" xsd:string
@@ -306526,7 +306552,6 @@ synonym: "D-Mannonate" EXACT [KEGG_COMPOUND]
 synonym: "D-Mannonate" RELATED [kegg.compound]
 synonym: "D-mannonic acid" EXACT IUPAC:NAME [IUPAC]
 synonym: "D-mannonic acid" RELATED IUPAC:NAME [iupac]
-synonym: "D-mannonic acid" RELATED [uniprot_ft]
 xref: cas:642-99-9 {source="cas"}
 xref: kegg.compound:C00514 {source="kegg.compound"}
 xref: pdb-ccd:CS2 {source="pdb-ccd"}
@@ -309709,6 +309734,7 @@ xref: pubmed:2936374 {source="pubmed"}
 xref: webelements:Rh {source="webelements"}
 xref: wikipedia.en:Rhodium {source="wikipedia.en"}
 is_a: CHEBI:33358 ! cobalt group element atom
+is_a: CHEBI:33365 ! platinum group metal atom
 property_value: https://w3id.org/chemrof/charge "0" xsd:integer
 property_value: https://w3id.org/chemrof/generalized_empirical_formula "Rh" xsd:string
 property_value: https://w3id.org/chemrof/inchi_key_string "MHOVAHRLVXNVSD-UHFFFAOYSA-N" xsd:string
@@ -312718,8 +312744,8 @@ def: "An RNA molecule that transfers the coding information for protein synthesi
 subset: 3:STAR
 synonym: "messenger RNA" EXACT IUPAC:NAME [IUPAC]
 synonym: "messenger RNA" RELATED IUPAC:NAME [iupac]
-synonym: "mRNA" RELATED [iupac]
 synonym: "mRNA" RELATED [uniprot_ft]
+synonym: "mRNA" RELATED [iupac]
 synonym: "template RNA" RELATED [chebi]
 is_a: CHEBI:33697 ! ribonucleic acid
 
@@ -320520,6 +320546,26 @@ property_value: https://w3id.org/chemrof/mass "325.191" xsd:decimal
 property_value: inchi:string "InChI=1S/C16H14Cl2O3/c1-2-21-15(19)16(20,11-3-7-13(17)8-4-11)12-5-9-14(18)10-6-12/h3-10,20H,2H2,1H3" xsd:string
 property_value: monoisotopic:mass "324.032" xsd:decimal
 property_value: smiles:string "CCOC(=O)C(O)(c1ccc(Cl)cc1)c1ccc(Cl)cc1" xsd:string
+
+[Term]
+id: CHEBI:34627
+name: chlorodibromomethane
+namespace: chebi_ontology
+subset: 2:STAR
+synonym: "Chlorodibromomethane" RELATED [kegg.compound]
+synonym: "Dibromochloromethane" RELATED [kegg.compound]
+xref: cas:124-48-1 {source="cas"}
+xref: hmdb:HMDB0059903 {source="hmdb"}
+xref: kegg.compound:C14692 {source="kegg.compound"}
+is_a: CHEBI:36683 ! organochlorine compound
+is_a: CHEBI:760803 ! trihalomethane
+property_value: https://w3id.org/chemrof/charge "0" xsd:integer
+property_value: https://w3id.org/chemrof/generalized_empirical_formula "CHBr2Cl" xsd:string
+property_value: https://w3id.org/chemrof/inchi_key_string "GATVIKZLVQHOMN-UHFFFAOYSA-N" xsd:string
+property_value: https://w3id.org/chemrof/mass "208.28" xsd:decimal
+property_value: inchi:string "InChI=1S/CHBr2Cl/c2-1(3)4/h1H" xsd:string
+property_value: monoisotopic:mass "205.81335" xsd:decimal
+property_value: smiles:string "ClC(Br)Br" xsd:string
 
 [Term]
 id: CHEBI:34630
@@ -345805,7 +345851,6 @@ subset: 3:STAR
 synonym: "1-Alkyl-2-acylglycerophosphoethanolamine" RELATED [kegg.compound]
 synonym: "1-Organyl-2-acyl-sn-glycero-3-phosphoethanolamine" RELATED [kegg.compound]
 synonym: "1-Radyl-2-acyl-sn-glycero-3-phosphoethanolamine" RELATED [kegg.compound]
-synonym: "O-1-alkyl-2-acyl-sn-glycero-3-phosphoethanolamine" RELATED [uniprot_ft]
 xref: kegg.compound:C04475 {source="kegg.compound"}
 is_a: CHEBI:68520 ! alkyl,acyl-sn-glycero-3-phosphoethanolamine
 relationship: RO:0000087 CHEBI:77746 ! has role human metabolite
@@ -352523,7 +352568,6 @@ alt_id: CHEBI:19930
 subset: 3:STAR
 synonym: "1,2-Diacyl-sn-glycero-3-phospho-sn-glycerol 3'-phosphate" RELATED [kegg.compound]
 synonym: "1-(3-sn-phosphatidyl)-sn-glycerol 3-phosphates" RELATED [chebi]
-synonym: "3(3-sn-phosphatidyl)-sn-glycerol 1-phosphate" RELATED [uniprot_ft]
 synonym: "Phosphatidylglycerophosphate" RELATED [kegg.compound]
 xref: kegg.compound:C03892 {source="kegg.compound"}
 is_a: CHEBI:17264 ! phosphatidylglycerol phosphate
@@ -371559,7 +371603,6 @@ alt_id: CHEBI:13784
 alt_id: CHEBI:26445
 alt_id: CHEBI:7263
 subset: 3:STAR
-synonym: "an N-D-ribosylpyrimidine" RELATED [uniprot_ft]
 is_a: CHEBI:18254 ! ribonucleoside
 is_a: CHEBI:26440 ! pyrimidine nucleoside
 
@@ -371571,7 +371614,6 @@ alt_id: CHEBI:13681
 alt_id: CHEBI:26448
 def: "Any compound having a pyrimidine as part of its structure." []
 subset: 3:STAR
-synonym: "a pyrimidine" RELATED [uniprot_ft]
 is_a: CHEBI:38313 ! diazines
 
 [Term]
@@ -375215,6 +375257,50 @@ property_value: https://w3id.org/chemrof/mass "107.156" xsd:decimal
 property_value: inchi:string "InChI=1S/C7H9N/c8-6-7-4-2-1-3-5-7/h1-5H,6,8H2" xsd:string
 property_value: monoisotopic:mass "107.0735" xsd:decimal
 property_value: smiles:string "NCc1ccccc1" xsd:string
+
+[Term]
+id: CHEBI:40547
+name: 1-aminocyclopentanecarboxylic acid
+namespace: chebi_ontology
+def: "A non-proteinogenic α-amino acid that is cyclopentane substituted at position 1 by amino and carboxy groups." []
+subset: 3:STAR
+synonym: "1-Amino-1-carboxycyclopentane" RELATED [nist]
+synonym: "1-Amino-1-cyclopentanecarboxylic acid" RELATED [drugbank]
+synonym: "1-Aminocyclopentane-1-carboxylic acid" RELATED [drugbank]
+synonym: "1-aminocyclopentane-1-carboxylic acid" EXACT IUPAC:NAME [IUPAC]
+synonym: "1-aminocyclopentane-1-carboxylic acid" RELATED IUPAC:NAME [iupac]
+synonym: "1-Aminocyclopentanecarboxylic acid" RELATED [kegg.compound]
+synonym: "ACPC" RELATED [nist]
+synonym: "Cyclo-leucine" RELATED [drugbank]
+synonym: "Cycloleucin" RELATED [chemidplus]
+synonym: "Cycloleucine" RELATED [kegg.compound]
+xref: cas:52-52-8 {source="cas"}
+xref: chemspider:2798 {source="chemspider"}
+xref: drugbank:DB04620 {source="drugbank"}
+xref: kegg.compound:C03969 {source="kegg.compound"}
+xref: pdb-ccd:AC5 {source="pdb-ccd"}
+xref: pubmed:13880910 {source="pubmed"}
+xref: pubmed:13916973 {source="pubmed"}
+xref: pubmed:13983935 {source="pubmed"}
+xref: pubmed:15747318 {source="pubmed"}
+xref: pubmed:22402366 {source="pubmed"}
+xref: pubmed:5673450 {source="pubmed"}
+xref: pubmed:5703023 {source="pubmed"}
+xref: pubmed:6028026 {source="pubmed"}
+xref: pubmed:624950 {source="pubmed"}
+xref: pubmed:956827 {source="pubmed"}
+xref: pubmed:970113 {source="pubmed"}
+xref: reaxys:636626 {source="reaxys"}
+xref: wikipedia.en:Cycloleucine {source="wikipedia.en"}
+is_a: CHEBI:83925 ! non-proteinogenic alpha-amino acid
+relationship: RO:0000087 CHEBI:78756 ! has role EC 2.5.1.6 (methionine adenosyltransferase) inhibitor
+property_value: https://w3id.org/chemrof/charge "0" xsd:integer
+property_value: https://w3id.org/chemrof/generalized_empirical_formula "C6H11NO2" xsd:string
+property_value: https://w3id.org/chemrof/inchi_key_string "NILQLFBWTXNUOE-UHFFFAOYSA-N" xsd:string
+property_value: https://w3id.org/chemrof/mass "129.159" xsd:decimal
+property_value: inchi:string "InChI=1S/C6H11NO2/c7-6(5(8)9)3-1-2-4-6/h1-4,7H2,(H,8,9)" xsd:string
+property_value: monoisotopic:mass "129.07898" xsd:decimal
+property_value: smiles:string "NC1(C(=O)O)CCCC1" xsd:string
 
 [Term]
 id: CHEBI:4055
@@ -383473,6 +383559,7 @@ synonym: "dapsona" RELATED http://purl.obolibrary.org/obo/chebi/INN [chemidplus]
 synonym: "DAPSONE" RELATED [chembl]
 synonym: "Dapsone" RELATED [kegg.compound]
 synonym: "dapsone" RELATED http://purl.obolibrary.org/obo/chebi/INN [chebi]
+synonym: "dapsone" RELATED [uniprot_ft]
 synonym: "dapsonum" RELATED http://purl.obolibrary.org/obo/chebi/INN [chemidplus]
 synonym: "DDS" RELATED [chebi]
 synonym: "Diaminodiphenylsulfone" RELATED [chembl]
@@ -383598,19 +383685,24 @@ property_value: smiles:string "CC(C)Cn1c(=O)n(C)c(=O)c2ncnc21" xsd:string
 id: CHEBI:43254
 name: (4S)-4-hydroxy-3,4-dihydropyrimidin-2(1H)-one
 namespace: chebi_ontology
-subset: 1:STAR
-synonym: "(4S)-4-hydroxy-3,4-dihydropyrimidin-2(1H)-one" RELATED [pdb-ccd]
-synonym: "4-HYDROXY-3,4-DIHYDRO-1H-PYRIMIDIN-2-ONE" RELATED [pdb-ccd]
+subset: 2:STAR
+synonym: "(4S)-4-hydroxy-3,4-dihydro-1H-pyrimidin-2-one" RELATED [chebi]
+synonym: "(4S)-4-hydroxy-3,4-dihydro-2(1H)-pyrimidinone" RELATED [drugbank]
+synonym: "(4S)-4-hydroxy-3,4-dihydropyrimidin-2(1H)-one" EXACT IUPAC:NAME [IUPAC]
+synonym: "(4S)-4-hydroxy-3,4-dihydropyrimidin-2(1H)-one" RELATED IUPAC:NAME [iupac]
+xref: drugbank:DB03939 {source="drugbank"}
+xref: glytoucan:393942 {source="glytoucan"}
 xref: pdb-ccd:HPY {source="pdb-ccd"}
+xref: pubmed:11812140 {source="pubmed"}
+xref: pubmed:12906827 {source="pubmed"}
 is_a: CHEBI:38337 ! pyrimidone
-relationship: RO:0018036 CHEBI:17568 ! is tautomer of uracil
 property_value: https://w3id.org/chemrof/charge "0" xsd:integer
 property_value: https://w3id.org/chemrof/generalized_empirical_formula "C4H6N2O2" xsd:string
 property_value: https://w3id.org/chemrof/inchi_key_string "DEAAWXYGBWCVJW-VKHMYHEASA-N" xsd:string
 property_value: https://w3id.org/chemrof/mass "114.104" xsd:decimal
 property_value: inchi:string "InChI=1S/C4H6N2O2/c7-3-1-2-5-4(8)6-3/h1-3,7H,(H2,5,6,8)/t3-/m0/s1" xsd:string
 property_value: monoisotopic:mass "114.04293" xsd:decimal
-property_value: smiles:string "[H]O[C@@]1([H])C([H])=C([H])N([H])C(=O)N1[H]" xsd:string
+property_value: smiles:string "O=C1NC=C[C@H](O)N1" xsd:string
 
 [Term]
 id: CHEBI:43263
@@ -397646,7 +397738,6 @@ namespace: chebi_ontology
 def: "The <small>D</small>-enantiomer of altronic acid." []
 subset: 3:STAR
 synonym: "D-altronic acid" EXACT IUPAC:NAME [IUPAC]
-synonym: "D-altronic acid" RELATED [uniprot_ft]
 synonym: "D-altronic acid" RELATED IUPAC:NAME [iupac]
 xref: cas:24871-35-0 {source="cas"}
 xref: kegg.compound:C00817 {source="kegg.compound"}
@@ -440672,6 +440763,7 @@ property_value: smiles:string "CN[C@@H](C)[C@@H](O)c1ccccc1" xsd:string
 id: CHEBI:5121
 name: flupenthixol
 namespace: chebi_ontology
+alt_id: CHEBI:93235
 def: "A thioxanthene derivative having a trifluoromethyl substituent at the 2-position and a 3-(4-(2-hydroxyethyl)piperazin-1-yl)propylidene group at the 10-position with undefined double bond stereochemistry." []
 subset: 3:STAR
 synonym: "2-(4-{3-[2-(trifluoromethyl)-4a,9a-dihydro-9H-thioxanthen-9-ylidene]propyl}piperazin-1-yl)ethanol" EXACT IUPAC:NAME [IUPAC]
@@ -440680,12 +440772,13 @@ synonym: "2-Trifluoromethyl-9-(3-(4-(2-hydroxyethyl)piperazin-1-yl)propylidene)t
 synonym: "2-Trifluoromethyl-9-(3-(4-(beta-hydroxyethyl)-1-piperazinyl)propylidene)thioxanthene" RELATED [chemidplus]
 synonym: "4-(3-(2-(Trifluoromethyl)-9H-thioxanthen-9-ylidene)propyl)-1-piperazineethanol" RELATED [chemidplus]
 synonym: "4-(3-(2-(Trifluoromethyl)thioxanthen-9-ylidene)propyl)-1-piperazineethanol" RELATED [chemidplus]
-synonym: "flupentixol" RELATED http://purl.obolibrary.org/obo/chebi/INN [chemidplus]
 synonym: "flupentixol" RELATED http://purl.obolibrary.org/obo/chebi/INN [who_mednet]
-synonym: "flupentixolum" RELATED [who_mednet]
+synonym: "flupentixolum" RELATED http://purl.obolibrary.org/obo/chebi/INN [who_mednet]
 xref: cas:2709-56-0 {source="cas"}
 xref: drugbank:DB00875 {source="drugbank"}
+xref: drugcentral:1211 {source="drugcentral"}
 xref: kegg.drug:D01044 {source="kegg.drug"}
+xref: lincs.smallmolecule:LSM-3573 {source="lincs.smallmolecule"}
 xref: patent:GB925538 {source="patent"}
 xref: patent:US3282930 {source="patent"}
 xref: patent:US3681346 {source="patent"}
@@ -440696,7 +440789,7 @@ xref: pubmed:8826544 {source="pubmed"}
 xref: pubmed:9682999 {source="pubmed"}
 xref: wikipedia.en:Flupentixol {source="wikipedia.en"}
 is_a: CHEBI:15734 ! primary alcohol
-is_a: CHEBI:24062 ! fluorine molecular entity
+is_a: CHEBI:37143 ! organofluorine compound
 is_a: CHEBI:46845 ! N-alkylpiperazine
 is_a: CHEBI:50930 ! thioxanthenes
 relationship: RO:0000087 CHEBI:35469 ! has role antidepressant
@@ -450570,13 +450663,14 @@ name: cytochalasin D
 namespace: chebi_ontology
 def: "An organic heterotricyclic compound that is a mycotoxin produced by <em>Helminthosporium</em> and other moulds which is cell permeable and a potent inhibitor of actin polymerisation and DNA synthesis." []
 subset: 3:STAR
-synonym: "(3S,3aR,4S,6S,7E,10S,12R,13E,15R,15aR)-3-benzyl-6,12-dihydroxy-4,10,12-trimethyl-5-methylene-1,11-dioxo-2,3,3a,4,5,6,6a,9,10,11,12,15-dodecahydro-1H-cycloundeca[d]isoindol-15-yl acetate" EXACT IUPAC:NAME [IUPAC]
-synonym: "(3S,3aR,4S,6S,7E,10S,12R,13E,15R,15aR)-3-benzyl-6,12-dihydroxy-4,10,12-trimethyl-5-methylene-1,11-dioxo-2,3,3a,4,5,6,6a,9,10,11,12,15-dodecahydro-1H-cycloundeca[d]isoindol-15-yl acetate" RELATED IUPAC:NAME [iupac]
+synonym: "(3S,3aR,4S,6S,6aR,7E,10S,12R,13E,15R,15aR)-3-benzyl-6,12-dihydroxy-4,10,12-trimethyl-5-methylidene-1,11-dioxo-2,3,3a,4,5,6,6a,9,10,11,12,15-dodecahydro-1H-cycloundeca[d]isoindol-15-yl acetate" EXACT IUPAC:NAME [IUPAC]
+synonym: "(3S,3aR,4S,6S,6aR,7E,10S,12R,13E,15R,15aR)-3-benzyl-6,12-dihydroxy-4,10,12-trimethyl-5-methylidene-1,11-dioxo-2,3,3a,4,5,6,6a,9,10,11,12,15-dodecahydro-1H-cycloundeca[d]isoindol-15-yl acetate" RELATED IUPAC:NAME [iupac]
 synonym: "7,18-Dihydroxy-10-phenyl-5,16,18-trimethyl-(11)cytochalas-21-acetoxy-6(12),13,19-trien-17-one" RELATED [chemidplus]
 synonym: "Cytohalasin D" RELATED [chemidplus]
 synonym: "Lygosporin A" RELATED [chemidplus]
 synonym: "Zygosporin A" RELATED [chemidplus]
 xref: cas:22144-77-0 {source="cas"}
+xref: lipidmaps:LMPK11000026 {source="lipidmaps"}
 xref: pdb-ccd:CY9 {source="pdb-ccd"}
 xref: pubmed:20010439 {source="pubmed"}
 xref: pubmed:22305779 {source="pubmed"}
@@ -450602,11 +450696,11 @@ relationship: RO:0000087 CHEBI:59517 ! has role DNA synthesis inhibitor
 relationship: RO:0000087 CHEBI:70728 ! has role actin polymerisation inhibitor
 property_value: https://w3id.org/chemrof/charge "0" xsd:integer
 property_value: https://w3id.org/chemrof/generalized_empirical_formula "C30H37NO6" xsd:string
-property_value: https://w3id.org/chemrof/inchi_key_string "SDZRWUKZFQQKKV-FJUULPFHSA-N" xsd:string
+property_value: https://w3id.org/chemrof/inchi_key_string "SDZRWUKZFQQKKV-JHADDHBZSA-N" xsd:string
 property_value: https://w3id.org/chemrof/mass "507.627" xsd:decimal
-property_value: inchi:string "InChI=1S/C30H37NO6/c1-17-10-9-13-22-26(33)19(3)18(2)25-23(16-21-11-7-6-8-12-21)31-28(35)30(22,25)24(37-20(4)32)14-15-29(5,36)27(17)34/h6-9,11-15,17-18,22-26,33,36H,3,10,16H2,1-2,4-5H3,(H,31,35)/b13-9+,15-14+/t17-,18+,22?,23-,24+,25-,26+,29+,30+/m0/s1" xsd:string
+property_value: inchi:string "InChI=1S/C30H37NO6/c1-17-10-9-13-22-26(33)19(3)18(2)25-23(16-21-11-7-6-8-12-21)31-28(35)30(22,25)24(37-20(4)32)14-15-29(5,36)27(17)34/h6-9,11-15,17-18,22-26,33,36H,3,10,16H2,1-2,4-5H3,(H,31,35)/b13-9+,15-14+/t17-,18+,22-,23-,24+,25-,26+,29+,30+/m0/s1" xsd:string
 property_value: monoisotopic:mass "507.26209" xsd:decimal
-property_value: smiles:string "[H][C@]12[C@H](Cc3ccccc3)NC(=O)[C@@]13C(/C=C/C[C@H](C)C(=O)[C@](C)(O)/C=C/[C@H]3OC(C)=O)[C@H](O)C(=C)[C@H]2C" xsd:string
+property_value: smiles:string "[H][C@]12[C@H](Cc3ccccc3)NC(=O)[C@]13[C@H](OC(C)=O)/C=C/[C@@](C)(O)C(=O)[C@@H](C)C/C=C/[C@@]3([H])[C@H](O)C(=C)[C@H]2C" xsd:string
 
 [Term]
 id: CHEBI:53000
@@ -462435,7 +462529,7 @@ synonym: "3'-phosphonatoadenosine 5'-{3-[(3R)-4-{[3-({2-[(L-3-azaniumylbutanoyl)
 synonym: "3'-phosphonatoadenosine 5'-{3-[(3R)-4-{[3-({2-[(L-3-azaniumylbutanoyl)sulfanyl]ethyl}amino)-3-oxopropyl]amino}-3-hydroxy-2,2-dimethyl-4-oxobutyl] diphosphate}" RELATED IUPAC:NAME [iupac]
 synonym: "L-3-aminobutanoyl-CoA trianion" RELATED [chebi]
 synonym: "L-3-aminobutanoyl-coenzyme A(3-)" RELATED [chebi]
-is_a: CHEBI:58946 ! acyl-CoA oxoanion
+is_a: CHEBI:133901 ! 3-aminobutyryl-CoA(3-)
 relationship: RO:0018033 CHEBI:15512 ! is conjugate base of L-3-aminobutanoyl-CoA
 property_value: https://w3id.org/chemrof/charge "-3" xsd:integer
 property_value: https://w3id.org/chemrof/generalized_empirical_formula "C25H40N8O17P3S" xsd:string
@@ -467870,8 +467964,8 @@ subset: 3:STAR
 synonym: "(2E,4Z,6S)-6-ammonio-2-hydroxy-4-(2-oxoethylidene)hept-2-enedioate" RELATED [chebi]
 synonym: "(2E,4Z,6S)-6-azaniumyl-2-hydroxy-4-(2-oxoethylidene)hept-2-enedioate" EXACT IUPAC:NAME [IUPAC]
 synonym: "(2E,4Z,6S)-6-azaniumyl-2-hydroxy-4-(2-oxoethylidene)hept-2-enedioate" RELATED IUPAC:NAME [iupac]
+synonym: "4,5-seco-dopa" RELATED [uniprot_ft]
 synonym: "4,5-seco-dopa(1-)" RELATED [metacyc.compound]
-synonym: "4-(L-alanin-3-yl)-2-hydroxy-cis,cis-muconate 6-semialdehyde" RELATED [uniprot_ft]
 synonym: "4-(L-alanin-3-yl)-2-hydroxy-cis,cis-muconate 6-semialdehyde anion" RELATED [chebi]
 xref: metacyc.compound:CPD-253 {source="metacyc.compound"}
 is_a: CHEBI:35693 ! dicarboxylic acid anion
@@ -469127,7 +469221,6 @@ subset: 3:STAR
 synonym: "2,3-bis-O-(geranylgeranyl)glycerol 1-phosphate dianion" RELATED [chebi]
 synonym: "2,3-bis[(2E,6E,10E)-3,7,11,15-tetramethylhexadeca-2,6,10,14-tetraen-1-yloxy]propyl phosphate" EXACT IUPAC:NAME [IUPAC]
 synonym: "2,3-bis[(2E,6E,10E)-3,7,11,15-tetramethylhexadeca-2,6,10,14-tetraen-1-yloxy]propyl phosphate" RELATED IUPAC:NAME [iupac]
-synonym: "2,3-di-O-(geranylgeranyl)glycerol 1-phosphate" RELATED [uniprot_ft]
 is_a: CHEBI:58945 ! organophosphate oxoanion
 relationship: RO:0018033 CHEBI:16266 ! is conjugate base of 2,3-bis-O-(geranylgeranyl)glycerol 1-phosphate
 property_value: https://w3id.org/chemrof/charge "-2" xsd:integer
@@ -469567,7 +469660,6 @@ name: 4-carboxylato-2-hydroxyhexa-2,4-dienedioate(3-)
 namespace: chebi_ontology
 def: "Tricarboxylate anion of 4-carboxy-2-hydroxyhexa-2,4-dienedioic acid; major species at pH 7.3." []
 subset: 3:STAR
-synonym: "4-carboxy-2-hydroxyhexa-2,4-dienedioate" RELATED [uniprot_ft]
 synonym: "4-carboxylato-2-hydroxyhexa-2,4-dienedioate trianion" RELATED [chebi]
 synonym: "4-hydroxybuta-1,3-diene-1,2,4-tricarboxylate" EXACT IUPAC:NAME [IUPAC]
 synonym: "4-hydroxybuta-1,3-diene-1,2,4-tricarboxylate" RELATED IUPAC:NAME [iupac]
@@ -470423,7 +470515,6 @@ namespace: chebi_ontology
 def: "A nucleotide-sugar oxoanion arising from deprotonation of diphosphate and carboxy groups of UDP-<em>N</em>-acetyl-3-<em>O</em>-(1-carboxyvinyl)-<small>D</small>-glucosamine; major species at pH 7.3." []
 subset: 3:STAR
 synonym: "UDP-N-acetyl-3-O-(1-carboxylatovinyl)-D-glucosamine trianion" RELATED [chebi]
-synonym: "UDP-N-acetyl-3-O-(1-carboxyvinyl)-D-glucosamine" RELATED [uniprot_ft]
 synonym: "uridine 5'-{3-[2-acetamido-3-O-(1-carboxylatoethenyl)-2-deoxy-D-glucopyranosyl] diphosphate}" EXACT IUPAC:NAME [IUPAC]
 synonym: "uridine 5'-{3-[2-acetamido-3-O-(1-carboxylatoethenyl)-2-deoxy-D-glucopyranosyl] diphosphate}" RELATED IUPAC:NAME [iupac]
 is_a: CHEBI:59737 ! nucleotide-sugar oxoanion
@@ -476484,7 +476575,6 @@ def: "The conjugate base of rosmarinic acid; major species at pH 7.3." []
 subset: 3:STAR
 synonym: "3-(3,4-dihydroxyphenyl)-2-[(2E)-3-(3,4-dihydroxyphenyl)prop-2-enoyloxy]propanoate" EXACT IUPAC:NAME [IUPAC]
 synonym: "3-(3,4-dihydroxyphenyl)-2-[(2E)-3-(3,4-dihydroxyphenyl)prop-2-enoyloxy]propanoate" RELATED IUPAC:NAME [iupac]
-synonym: "rosmarinate" RELATED [uniprot_ft]
 synonym: "rosmarinate anion" RELATED [chebi]
 synonym: "rosmarinate(1-)" RELATED [chebi]
 is_a: CHEBI:35757 ! monocarboxylic acid anion
@@ -476584,7 +476674,6 @@ namespace: chebi_ontology
 def: "The conjugate base of 2-hydroxy-6-oxohexa-2,4-dienoic acid; major species at pH 7.3." []
 subset: 3:STAR
 synonym: "2-hydroxy-6-oxohexa-2,4-dienoate" EXACT IUPAC:NAME [IUPAC]
-synonym: "2-hydroxy-6-oxohexa-2,4-dienoate" RELATED [uniprot_ft]
 synonym: "2-hydroxy-6-oxohexa-2,4-dienoate" RELATED IUPAC:NAME [iupac]
 synonym: "2-hydroxy-6-oxohexa-2,4-dienoate" RELATED [chebi]
 synonym: "2-hydroxy-6-oxohexa-2,4-dienoate anion" RELATED [chebi]
@@ -476639,7 +476728,6 @@ subset: 3:STAR
 synonym: "2-(1,2-dihydroxyethyl)-3,4,5-trioxooxolan-2-ide" EXACT IUPAC:NAME [IUPAC]
 synonym: "2-(1,2-dihydroxyethyl)-3,4,5-trioxooxolan-2-ide" RELATED IUPAC:NAME [iupac]
 synonym: "2-(1,2-dihydroxyethyl)-3,4,5-trioxotetrahydrofuran-2-ide" RELATED [chebi]
-synonym: "dehydroascorbate" RELATED [uniprot_ft]
 synonym: "dehydroascorbic acid anion" RELATED [chebi]
 synonym: "dehydroascorbide anion" RELATED [chebi]
 xref: metacyc.compound:L-DEHYDRO-ASCORBATE {source="metacyc.compound"}
@@ -476885,7 +476973,6 @@ namespace: chebi_ontology
 alt_id: CHEBI:57821
 def: "Trianion of UDP-<em>N</em>-acetylmuramoyl-<small>L</small>-alanyl-γ-<small>D</small>-glutamyl-<small>L</small>-lysyl-<small>D</small>-alanyl-<small>D</small>-alanine(3−) arising from deprotonation of diphosphate and carboxy groups and protonation of the side-chain amino group of the lysyl residue; major species at pH 7.3." []
 subset: 3:STAR
-synonym: "UDP-N-acetylmuramoyl-L-alanyl-D-glutamyl-L-lysyl-D-alanyl-D-alanine" RELATED [uniprot_ft]
 synonym: "UDP-N-acetylmuramoyl-L-alanyl-gamma-D-glutamyl-L-lysyl-D-alanyl-D-alaninate trianion" RELATED [chebi]
 synonym: "UDP-N-acetylmuramoyl-L-alanyl-gamma-D-glutamyl-L-lysyl-D-alanyl-D-alanine trianion" RELATED [chebi]
 synonym: "uridine 5'-(3-{2-acetamido-3-O-[(2R,5R,8S,16S)-8-(4-azaniumylbutyl)-2,13-dicarboxylato-5,16-dimethyl-4,7,10,15,18-pentaoxo-3,6,9,14,17-pentaazaicosan-19-yl]-2-deoxy-D-glucopyranosyl} diphosphate)" EXACT IUPAC:NAME [IUPAC]
@@ -477146,7 +477233,6 @@ name: dTDP-6-deoxy-L-talose(2-)
 namespace: chebi_ontology
 def: "A nucleotide-sugar oxoanion arising from deprotonation of the phosphate OH groups of dTDP-6-deoxy-<small>L</small>-talose; major species at pH 7.3." []
 subset: 3:STAR
-synonym: "dTDP-6-deoxy-L-talose" RELATED [uniprot_ft]
 synonym: "dTDP-6-deoxy-L-talose dianion" RELATED [chebi]
 synonym: "thymidine 5'-[3-(6-deoxy-L-talopyranosyl) diphosphate]" EXACT IUPAC:NAME [IUPAC]
 synonym: "thymidine 5'-[3-(6-deoxy-L-talopyranosyl) diphosphate]" RELATED IUPAC:NAME [iupac]
@@ -479759,7 +479845,7 @@ subset: 3:STAR
 synonym: "(2E,4Z,7S)-7-ammonio-5-formyl-2-hydroxyocta-2,4-dienedioate" RELATED [iupac]
 synonym: "(2E,4Z,7S)-7-azaniumyl-5-formyl-2-hydroxyocta-2,4-dienedioate" EXACT IUPAC:NAME [IUPAC]
 synonym: "(2E,4Z,7S)-7-azaniumyl-5-formyl-2-hydroxyocta-2,4-dienedioate" RELATED IUPAC:NAME [iupac]
-synonym: "5-(L-alanin-3-yl)-2-hydroxy-cis,cis-muconate 6-semialdehyde" RELATED [uniprot_ft]
+synonym: "2,3-seco-dopa" RELATED [uniprot_ft]
 synonym: "5-(L-alanin-3-yl)-2-hydroxy-cis,cis-muconate 6-semialdehyde anion" RELATED [chebi]
 is_a: CHEBI:33558 ! alpha-amino-acid anion
 relationship: RO:0018033 CHEBI:17671 ! is conjugate base of 5-(L-alanin-3-yl)-2-hydroxy-cis,cis-muconate 6-semialdehyde
@@ -480767,7 +480853,6 @@ def: "A hydroxy monocarboxylic acid anion that is the conjugate base of 3-(3,4-d
 subset: 3:STAR
 synonym: "3-(3,4-dihydroxyphenyl)-2-hydroxypropanoate" EXACT IUPAC:NAME [IUPAC]
 synonym: "3-(3,4-dihydroxyphenyl)-2-hydroxypropanoate" RELATED IUPAC:NAME [iupac]
-synonym: "3-(3,4-dihydroxyphenyl)lactate" RELATED [uniprot_ft]
 synonym: "3-(3,4-dihydroxyphenyl)lactate anion" RELATED [chebi]
 synonym: "3-(3,4-dihydroxyphenyl)lactate(1-)" RELATED [chebi]
 is_a: CHEBI:36059 ! hydroxy monocarboxylic acid anion
@@ -481761,7 +481846,6 @@ name: farnesyl triphosphate(3-)
 namespace: chebi_ontology
 def: "An organophosphate oxoanion arising from deprotonation of three of the four free triphosphate OH groups of farnesyl triphosphate; major species at pH 7.3." []
 subset: 3:STAR
-synonym: "2-trans,6-trans-farnesyl triphosphate (3-)" RELATED [uniprot_ft]
 synonym: "farnesyl triphosphate trianion" RELATED [chebi]
 is_a: CHEBI:58945 ! organophosphate oxoanion
 relationship: RO:0018033 CHEBI:17961 ! is conjugate base of farnesyl triphosphate
@@ -483678,7 +483762,6 @@ name: UDP-D-galactofuranose(2-)
 namespace: chebi_ontology
 def: "A nucleotide-sugar oxoanion that is the dianion of UDP-<small>D</small>-galactofuranose." []
 subset: 3:STAR
-synonym: "UDP-D-galacto-(1->4)-furanose" RELATED [uniprot_ft]
 is_a: CHEBI:59737 ! nucleotide-sugar oxoanion
 relationship: RO:0018033 CHEBI:18251 ! is conjugate base of UDP-D-galactofuranose
 property_value: https://w3id.org/chemrof/charge "-2" xsd:integer
@@ -483927,7 +484010,6 @@ def: "The conjugate base of a phosphatidyl-<small>L</small>-serine compound." []
 subset: 3:STAR
 synonym: "O-{[2,3-bis(alkanoyloxy)propoxy]phosphinato}-L-serine" EXACT IUPAC:NAME [IUPAC]
 synonym: "O-{[2,3-bis(alkanoyloxy)propoxy]phosphinato}-L-serine" RELATED IUPAC:NAME [iupac]
-synonym: "phosphatidyl-L-serine" RELATED [uniprot_ft]
 is_a: CHEBI:58944 ! dialkyl phosphate anion
 relationship: RO:0018033 CHEBI:18303 ! is conjugate base of phosphatidyl-L-serine
 property_value: https://w3id.org/chemrof/charge "-1" xsd:integer
@@ -484319,9 +484401,9 @@ name: L-2-aminohexanoic acid zwitterion
 namespace: chebi_ontology
 def: "An <small>L</small>-α-amino acid zwitterion obtained from <small>L</small>-2-aminohexanoic acid by transfer of a proton from the carboxy group to the amino group. It is the major species at pH 7.3." []
 subset: 3:STAR
+synonym: "(2<i>S</i>)-2-aminohexanoate" RELATED [uniprot_ft]
 synonym: "(2S)-2-ammoniohexanoate" EXACT IUPAC:NAME [IUPAC]
 synonym: "(2S)-2-ammoniohexanoate" RELATED IUPAC:NAME [iupac]
-synonym: "L-2-aminohexanoate" RELATED [uniprot_ft]
 synonym: "L-norleucine zwitterion" RELATED [chebi]
 is_a: CHEBI:59869 ! L-alpha-amino acid zwitterion
 relationship: RO:0018036 CHEBI:18347 ! is tautomer of L-norleucine
@@ -485287,7 +485369,6 @@ name: UDP-3-O-(3-hydroxytetradecanoyl)-D-glucosamine(1-)
 namespace: chebi_ontology
 def: "A nucleotide-sugar oxoanion that is the conjugate base of UDP-3-<em>O</em>-(3-hydroxytetradecanoyl)-<small>D</small>-glucosamine, having an  anionic diphosphate function and a protonated primary amino group." []
 subset: 3:STAR
-synonym: "UDP-3-O-(3-hydroxytetradecanoyl)-D-glucosamine" RELATED [uniprot_ft]
 synonym: "uridine 5'-{3-[2-amino-2-deoxy-3-O-(3-hydroxytetradecanoyl)-D-glucopyranosyl] diphosphate}" EXACT IUPAC:NAME [IUPAC]
 synonym: "uridine 5'-{3-[2-amino-2-deoxy-3-O-(3-hydroxytetradecanoyl)-D-glucopyranosyl] diphosphate}" RELATED IUPAC:NAME [iupac]
 is_a: CHEBI:59737 ! nucleotide-sugar oxoanion
@@ -487838,7 +487919,6 @@ def: "A dicarboxylic acid dianion arising from deprotonation of both carboxy gro
 subset: 3:STAR
 synonym: "2-hydroxy-6-oxonona-2,4,7-trienedioate" EXACT IUPAC:NAME [IUPAC]
 synonym: "2-hydroxy-6-oxonona-2,4,7-trienedioate" RELATED IUPAC:NAME [iupac]
-synonym: "2-hydroxy-6-oxonona-2,4,7-trienedioate" RELATED [uniprot_ft]
 is_a: CHEBI:28965 ! dicarboxylic acid dianion
 relationship: RO:0018033 CHEBI:31082 ! is conjugate base of 2-hydroxy-6-oxonona-2,4,7-trienedioic acid
 property_value: https://w3id.org/chemrof/charge "-2" xsd:integer
@@ -488479,7 +488559,6 @@ def: "An organosulfonate oxoanion arising from deprotonation of the sulfo and ca
 subset: 3:STAR
 synonym: "2-hydroxy-3-sulfonatopropanoate" EXACT IUPAC:NAME [IUPAC]
 synonym: "2-hydroxy-3-sulfonatopropanoate" RELATED IUPAC:NAME [iupac]
-synonym: "3-sulfolactate" RELATED [uniprot_ft]
 is_a: CHEBI:134249 ! alkanesulfonate oxoanion
 is_a: CHEBI:36059 ! hydroxy monocarboxylic acid anion
 relationship: RO:0018033 CHEBI:38023 ! is conjugate base of 3-sulfolactic acid
@@ -489689,9 +489768,9 @@ name: L-2,4-diazaniumylbutyrate
 namespace: chebi_ontology
 def: "Conjugate acid of <small>L</small>-2,4-diaminobutyric acid." []
 subset: 3:STAR
+synonym: "(2<i>S</i>)-2,4-diaminobutanoate" RELATED [uniprot_ft]
 synonym: "(2S)-2,4-diazaniumylbutanoate" EXACT IUPAC:NAME [IUPAC]
 synonym: "(2S)-2,4-diazaniumylbutanoate" RELATED IUPAC:NAME [iupac]
-synonym: "L-2,4-diaminobutanoate" RELATED [uniprot_ft]
 xref: metacyc.compound:CPD-470 {source="metacyc.compound"}
 is_a: CHEBI:33719 ! alpha-amino-acid cation
 relationship: RO:0018034 CHEBI:48950 ! is conjugate acid of L-2,4-diaminobutyric acid
@@ -491482,7 +491561,6 @@ name: UDP-2-acetamido-2-deoxy-D-glucuronate(3-)
 namespace: chebi_ontology
 def: "Trianion of UDP-<em>N</em>-acetyl-2-amino-2-deoxy-<small>D</small>-glucuronic acid arising from deprotonation of carboxylic acid and phosphate functions." []
 subset: 3:STAR
-synonym: "UDP-N-acetyl-2-amino-2-deoxy-D-glucuronate" RELATED [uniprot_ft]
 synonym: "UDP-N-acetyl-2-amino-2-deoxy-D-glucuronate trianion" RELATED [chebi]
 synonym: "uridine 5-{3-[2-(acetylamino)-2-deoxy-D-glucopyranosyluronate] diphosphate}" EXACT IUPAC:NAME [IUPAC]
 synonym: "uridine 5-{3-[2-(acetylamino)-2-deoxy-D-glucopyranosyluronate] diphosphate}" RELATED IUPAC:NAME [iupac]
@@ -492030,7 +492108,6 @@ def: "Dicarboxylate anion of 2,4-dihydroxyhept-2-enedioic acid." []
 subset: 3:STAR
 synonym: "2,4-Dihydroxyhept-2-1,7-dioate" RELATED [kegg.compound]
 synonym: "2,4-dihydroxyhept-2-enedioate" EXACT IUPAC:NAME [IUPAC]
-synonym: "2,4-dihydroxyhept-2-enedioate" RELATED [uniprot_ft]
 synonym: "2,4-dihydroxyhept-2-enedioate" RELATED IUPAC:NAME [iupac]
 synonym: "2,4-dihydroxyhept-2-enedioate anion" RELATED [chebi]
 synonym: "2,4-Dihydroxyhept-2-enedioic acid" RELATED [kegg.compound]
@@ -492308,6 +492385,32 @@ property_value: https://w3id.org/chemrof/mass "361.526" xsd:decimal
 property_value: inchi:string "InChI=1S/C22H35NO3/c1-2-3-4-5-6-7-8-9-10-11-12-13-14-15-16-17-18-19-21(24)23-20-22(25)26/h6-7,9-10,12-13,15-16H,2-5,8,11,14,17-20H2,1H3,(H,23,24)(H,25,26)/b7-6-,10-9-,13-12-,16-15-" xsd:string
 property_value: monoisotopic:mass "361.26169" xsd:decimal
 property_value: smiles:string "CCCCC/C=CC/C=CC/C=CC/C=CCCCC(=O)NCC(=O)O" xsd:string
+
+[Term]
+id: CHEBI:58972
+name: (E)-4-oxonon-2-enal
+namespace: chebi_ontology
+def: "The enal that is (<i>E</i>)-non-2-enal substituted with an oxo group at C-4." []
+subset: 3:STAR
+synonym: "(2E)-4-oxonon-2-enal" EXACT IUPAC:NAME [IUPAC]
+synonym: "(2E)-4-oxonon-2-enal" RELATED IUPAC:NAME [iupac]
+synonym: "(E)-4-oxonon-2-enal" RELATED [uniprot_ft]
+synonym: "4-Oxo-2-nonenal" RELATED [chemidplus]
+synonym: "ONE" RELATED [chebi]
+xref: cas:103560-62-9 {source="cas"}
+xref: pubmed:16603628 {source="pubmed"}
+xref: pubmed:23543734 {source="pubmed"}
+xref: reaxys:4963551 {source="reaxys"}
+is_a: CHEBI:51688 ! enal
+is_a: CHEBI:51689 ! enone
+relationship: RO:0000087 CHEBI:77746 ! has role human metabolite
+property_value: https://w3id.org/chemrof/charge "0" xsd:integer
+property_value: https://w3id.org/chemrof/generalized_empirical_formula "C9H14O2" xsd:string
+property_value: https://w3id.org/chemrof/inchi_key_string "SEPPVOUBHWNCAW-FNORWQNLSA-N" xsd:string
+property_value: https://w3id.org/chemrof/mass "154.209" xsd:decimal
+property_value: inchi:string "InChI=1S/C9H14O2/c1-2-3-4-6-9(11)7-5-8-10/h5,7-8H,2-4,6H2,1H3/b7-5+" xsd:string
+property_value: monoisotopic:mass "154.09938" xsd:decimal
+property_value: smiles:string "CCCCCC(=O)/C=C/C=O" xsd:string
 
 [Term]
 id: CHEBI:58974
@@ -578605,6 +578708,7 @@ synonym: "Macrobid" RELATED BRAND:NAME [chembl]
 synonym: "Macrodantin" RELATED BRAND:NAME [chembl]
 synonym: "N-(5-Nitrofurfurylidene)-1-aminohydantoin" RELATED [chemidplus]
 synonym: "nitrofurantoin" RELATED http://purl.obolibrary.org/obo/chebi/INN [kegg.drug]
+synonym: "nitrofurantoin" RELATED [uniprot_ft]
 synonym: "Nitrofurantoin (monohydrate/macrocrystals)" RELATED BRAND:NAME [chembl]
 synonym: "Nitrofurantoin anhydrous" RELATED [chembl]
 synonym: "Nitrofurantoin component of macrobid" RELATED BRAND:NAME [chembl]
@@ -591837,7 +591941,7 @@ synonym: "(2R)-3-[(1Z)-hexadec-1-en-1-yloxy]-2-hydroxypropyl 2-(trimethylammonio
 synonym: "1-(1-Enyl-palmitoyl)-glycero-3-phosphocholine" RELATED [hmdb]
 synonym: "1-(1-enyl-palmitoyl)-GPC" RELATED [chebi]
 synonym: "1-(1Z-hexadecenyl)-sn-glycero-3-phosphocholine" RELATED [lipidmaps]
-synonym: "1-(1Z-hexadecenyl)-sn-glycero-3-phosphocholine" RELATED [uniprot_ft]
+synonym: "1-<em>O</em>-(1<i>Z</i>-hexadecenyl)-<em>sn</em>-glycero-3-phosphocholine" RELATED [uniprot_ft]
 synonym: "GPC(P-16:0)" RELATED [chebi]
 synonym: "LPC P-16:0/0:0" RELATED [chebi]
 synonym: "LPC(P-16:0/0:0)" RELATED [chebi]
@@ -599275,6 +599379,23 @@ property_value: https://w3id.org/chemrof/generalized_empirical_formula "C12H16N5
 property_value: https://w3id.org/chemrof/mass "373.262" xsd:decimal
 property_value: monoisotopic:mass "373.07873" xsd:decimal
 property_value: smiles:string "*O[C@H]1[C@@H](O)[C@H](n2cnc3c(=O)nc(N(C)C)nc32)O[C@@H]1COP(*)(=O)O" xsd:string
+
+[Term]
+id: CHEBI:747873
+name: 2-(nonylsulfonylamino)benzoic acid
+namespace: chebi_ontology
+def: "an anorexic drug that inhibits glycerol-3-phosphate acyltransferase" []
+subset: 2:STAR
+synonym: "2-(Nonylsulfonamido)benzoic acid" RELATED [pubchem.compound]
+synonym: "FSG67" RELATED [pubchem.compound]
+is_a: CHEBI:50860 ! organic molecular entity
+property_value: https://w3id.org/chemrof/charge "0" xsd:integer
+property_value: https://w3id.org/chemrof/generalized_empirical_formula "C16H25NO4S" xsd:string
+property_value: https://w3id.org/chemrof/inchi_key_string "WNFXEGWGYFRRJC-UHFFFAOYSA-N" xsd:string
+property_value: https://w3id.org/chemrof/mass "327.446" xsd:decimal
+property_value: inchi:string "InChI=1S/C16H25NO4S/c1-2-3-4-5-6-7-10-13-22(20,21)17-15-12-9-8-11-14(15)16(18)19/h8-9,11-12,17H,2-7,10,13H2,1H3,(H,18,19)" xsd:string
+property_value: monoisotopic:mass "327.15043" xsd:decimal
+property_value: smiles:string "CCCCCCCCCS(=O)(=O)Nc1ccccc1C(=O)O" xsd:string
 
 [Term]
 id: CHEBI:7479
@@ -620132,6 +620253,49 @@ xref: pubmed:27020685 {source="pubmed"}
 is_a: CHEBI:60911 ! racemate
 relationship: RO:0000087 CHEBI:231911 ! has role renoprotective agent
 relationship: RO:0000087 CHEBI:35526 ! has role hypoglycemic agent
+
+[Term]
+id: CHEBI:755891
+name: bemcentinib
+namespace: chebi_ontology
+subset: 2:STAR
+synonym: "bemcentinib" RELATED http://purl.obolibrary.org/obo/chebi/INN [who_mednet]
+synonym: "BGB 324" RELATED [chembl]
+synonym: "BGB-324" RELATED [chembl]
+synonym: "BGB324" RELATED [chembl]
+synonym: "CS-1046" RELATED [chembl]
+synonym: "HY-15150" RELATED [chembl]
+synonym: "KB-80319" RELATED [chembl]
+synonym: "QC-11751" RELATED [chembl]
+synonym: "R 428" RELATED [chembl]
+synonym: "R-428" RELATED [chembl]
+synonym: "R428" RELATED [chembl]
+synonym: "SYN-1131" RELATED [chembl]
+synonym: "SYN1131" RELATED [chembl]
+synonym: "W-5845" RELATED [chembl]
+xref: pubmed:26555154 {source="pubmed"}
+xref: pubmed:27379978 {source="pubmed"}
+xref: pubmed:29466002 {source="pubmed"}
+xref: pubmed:33539089 {source="pubmed"}
+xref: pubmed:33733758 {source="pubmed"}
+xref: pubmed:33957388 {source="pubmed"}
+xref: pubmed:35279611 {source="pubmed"}
+xref: pubmed:36325401 {source="pubmed"}
+xref: pubmed:36358010 {source="pubmed"}
+xref: pubmed:38128234 {source="pubmed"}
+xref: pubmed:38169272 {source="pubmed"}
+xref: pubmed:38714043 {source="pubmed"}
+xref: pubmed:38913493 {source="pubmed"}
+is_a: CHEBI:37921 ! pyridazines
+relationship: RO:0000087 CHEBI:22587 ! has role antiviral agent
+relationship: RO:0000087 CHEBI:35610 ! has role antineoplastic agent
+property_value: https://w3id.org/chemrof/charge "0" xsd:integer
+property_value: https://w3id.org/chemrof/generalized_empirical_formula "C30H34N8" xsd:string
+property_value: https://w3id.org/chemrof/inchi_key_string "KXMZDGSRSGHMMK-VWLOTQADSA-N" xsd:string
+property_value: https://w3id.org/chemrof/mass "506.658" xsd:decimal
+property_value: inchi:string "InChI=1S/C30H34N8/c31-29-33-30(32-24-13-10-20-11-14-25(15-12-22(20)18-24)37-16-3-4-17-37)36-38(29)27-19-23-8-5-7-21-6-1-2-9-26(21)28(23)35-34-27/h1-2,6,9-10,13,18-19,25H,3-5,7-8,11-12,14-17H2,(H3,31,32,33,36)/t25-/m0/s1" xsd:string
+property_value: monoisotopic:mass "506.29064" xsd:decimal
+property_value: smiles:string "Nc1nc(Nc2ccc3c(c2)CC[C@@H](N2CCCC2)CC3)nn1-c1cc2c(nn1)-c1ccccc1CCC2" xsd:string
 
 [Term]
 id: CHEBI:755907
@@ -655161,6 +655325,36 @@ property_value: https://w3id.org/chemrof/mass "169.18" xsd:decimal
 property_value: inchi:string "InChI=1S/C8H11NO3/c9-2-1-5-3-7(11)8(12)4-6(5)10/h3-4,10-12H,1-2,9H2" xsd:string
 property_value: monoisotopic:mass "169.07389" xsd:decimal
 property_value: smiles:string "NCCc1cc(O)c(O)cc1O" xsd:string
+
+[Term]
+id: CHEBI:78756
+name: EC 2.5.1.6 (methionine adenosyltransferase) inhibitor
+namespace: chebi_ontology
+def: "An EC 2.5.1.* (non-methyl-alkyl or aryl transferase) inhibitor that interferes with the action of methionine adenosyltransferase (EC 2.5.1.6)." []
+subset: 3:STAR
+synonym: "adenosylmethionine synthetase inhibitor" RELATED [chebi]
+synonym: "adenosylmethionine synthetase inhibitors" RELATED [chebi]
+synonym: "AdoMet synthetase inhibitor" RELATED [chebi]
+synonym: "AdoMet synthetase inhibitors" RELATED [chebi]
+synonym: "ATP-methionine adenosyltransferase inhibitor" RELATED [chebi]
+synonym: "ATP-methionine adenosyltransferase inhibitors" RELATED [chebi]
+synonym: "ATP:L-methionine S-adenosyltransferase inhibitor" RELATED [chebi]
+synonym: "ATP:L-methionine S-adenosyltransferase inhibitors" RELATED [chebi]
+synonym: "EC 2.5.1.6 (methionine adenosyltransferase) inhibitors" RELATED [chebi]
+synonym: "EC 2.5.1.6 inhibitor" RELATED [chebi]
+synonym: "EC 2.5.1.6 inhibitors" RELATED [chebi]
+synonym: "methionine S-adenosyltransferase inhibitor" RELATED [chebi]
+synonym: "methionine S-adenosyltransferase inhibitors" RELATED [chebi]
+synonym: "methionine-activating enzyme inhibitor" RELATED [chebi]
+synonym: "methionine-activating enzyme inhibitors" RELATED [chebi]
+synonym: "S-adenosyl-L-methionine synthetase inhibitor" RELATED [chebi]
+synonym: "S-adenosyl-L-methionine synthetase inhibitors" RELATED [chebi]
+synonym: "S-adenosylmethionine synthase inhibitor" RELATED [chebi]
+synonym: "S-adenosylmethionine synthase inhibitors" RELATED [chebi]
+synonym: "S-adenosylmethionine synthetase inhibitor" RELATED [chebi]
+synonym: "S-adenosylmethionine synthetase inhibitors" RELATED [chebi]
+xref: wikipedia.en:S-adenosylmethionine_synthetase_enzyme {source="wikipedia.en"}
+is_a: CHEBI:76663 ! EC 2.5.1.* (non-methyl-alkyl or aryl transferase) inhibitor
 
 [Term]
 id: CHEBI:78757
@@ -710697,6 +710891,60 @@ property_value: monoisotopic:mass "349.20205" xsd:decimal
 property_value: smiles:string "O=CCCCC/C=CC[C@@H](O)/C=C/C=C/C=C[C@@H](O)CCCC(=O)[O-]" xsd:string
 
 [Term]
+id: CHEBI:90721
+name: N-[3-(aminomethyl)benzyl]acetamidine
+namespace: chebi_ontology
+def: "An aralkylamine that is <em>N</em>benzylacetamidine substituted at position 3 on the benzene ring by an aminomethyl group. An inhibitor of nitric oxide synthase." []
+subset: 3:STAR
+synonym: "1400 W" RELATED [chebi]
+synonym: "1400W" RELATED [chebi]
+synonym: "N-{[3-(aminomethyl)phenyl]methyl}ethanimidamide" EXACT IUPAC:NAME [IUPAC]
+synonym: "N-{[3-(aminomethyl)phenyl]methyl}ethanimidamide" RELATED IUPAC:NAME [iupac]
+synonym: "W 1400" RELATED [chemidplus]
+synonym: "W1400" RELATED [chebi]
+xref: cas:180001-34-7 {source="cas"}
+xref: chemspider:1389 {source="chemspider"}
+xref: drugbank:DB02044 {source="drugbank"}
+xref: pdb-ccd:14W {source="pdb-ccd"}
+xref: pubmed:11331003 {source="pubmed"}
+xref: pubmed:11459438 {source="pubmed"}
+xref: pubmed:11504810 {source="pubmed"}
+xref: pubmed:11564663 {source="pubmed"}
+xref: pubmed:12954642 {source="pubmed"}
+xref: pubmed:20663293 {source="pubmed"}
+xref: pubmed:24096697 {source="pubmed"}
+xref: pubmed:24995119 {source="pubmed"}
+xref: pubmed:25540738 {source="pubmed"}
+xref: pubmed:25619924 {source="pubmed"}
+xref: pubmed:26362773 {source="pubmed"}
+xref: pubmed:26526764 {source="pubmed"}
+xref: pubmed:27208748 {source="pubmed"}
+xref: pubmed:27888018 {source="pubmed"}
+xref: pubmed:29441689 {source="pubmed"}
+xref: pubmed:29924417 {source="pubmed"}
+xref: pubmed:30590117 {source="pubmed"}
+xref: pubmed:30940499 {source="pubmed"}
+xref: pubmed:31090233 {source="pubmed"}
+xref: pubmed:31226744 {source="pubmed"}
+xref: pubmed:32603502 {source="pubmed"}
+xref: pubmed:33269785 {source="pubmed"}
+xref: pubmed:9754916 {source="pubmed"}
+xref: reaxys:8054187 {source="reaxys"}
+is_a: CHEBI:18000 ! aralkylamine
+is_a: CHEBI:35359 ! carboxamidine
+is_a: CHEBI:50994 ! primary amino compound
+relationship: RO:0000087 CHEBI:176497 ! has role geroprotector
+relationship: RO:0000087 CHEBI:48422 ! has role angiogenesis inhibitor
+relationship: RO:0000087 CHEBI:61908 ! has role EC 1.14.13.39 (nitric oxide synthase) inhibitor
+property_value: https://w3id.org/chemrof/charge "0" xsd:integer
+property_value: https://w3id.org/chemrof/generalized_empirical_formula "C10H15N3" xsd:string
+property_value: https://w3id.org/chemrof/inchi_key_string "RODUKNYOEVZQPR-UHFFFAOYSA-N" xsd:string
+property_value: https://w3id.org/chemrof/mass "177.251" xsd:decimal
+property_value: inchi:string "InChI=1S/C10H15N3/c1-8(12)13-7-10-4-2-3-9(5-10)6-11/h2-5H,6-7,11H2,1H3,(H2,12,13)" xsd:string
+property_value: monoisotopic:mass "177.1266" xsd:decimal
+property_value: smiles:string "CC(=N)NCc1cccc(CN)c1" xsd:string
+
+[Term]
 id: CHEBI:90722
 name: 20-hydroxy-20-oxoleukotriene B4(2-)
 namespace: chebi_ontology
@@ -719933,11 +720181,11 @@ name: syringin
 namespace: chebi_ontology
 def: "A monosaccharide derivative that is <i>trans</i>-sinapyl alcohol attached to a β-<small>D</small>-glucopyranosyl residue at position 1 via a glycosidic linkage." []
 subset: 3:STAR
+synonym: "(<i>E</i>)-sinapyl alcohol 4-<i>O</i>-β-<small>D</small>-glucopyranoside" RELATED [uniprot_ft]
 synonym: "(E)-sinapyl alcohol 4-glucoside" RELATED [chebi]
 synonym: "4-[(1E)-3-hydroxy-1-propen-1-yl]-2,6-dimethoxyphenyl beta-D-glucopyranoside" RELATED [chebi]
 synonym: "4-[(1E)-3-hydroxyprop-1-en-1-yl]-2,6-dimethoxyphenyl beta-D-glucopyranoside" EXACT IUPAC:NAME [IUPAC]
 synonym: "4-[(1E)-3-hydroxyprop-1-en-1-yl]-2,6-dimethoxyphenyl beta-D-glucopyranoside" RELATED IUPAC:NAME [iupac]
-synonym: "4-O-(beta-D-glucosyl)-trans-4-sinapoyl alcohol" RELATED [uniprot_ft]
 synonym: "beta-Terpineol" RELATED [chemidplus]
 synonym: "eleutheroside B" RELATED [chemidplus]
 synonym: "eleutheroside B" RELATED [kegg.compound]
